@@ -4,6 +4,8 @@
 
 Companies forget. The people who made a decision leave, the post-mortem sits in a forgotten doc, and two years later another department makes the same mistake. OrgEcho is the organisation's institutional memory: before a manager makes a decision, it recalls similar decisions from **any department**, shows what actually happened, and gives a verdict grounded in the company's own history.
 
+**🚀 Live demo:** https://orgecho-l8tmpkwmhlac3rxuleprtp.streamlit.app/
+
 Built with [Hindsight](https://github.com/vectorize-io/hindsight) agent memory by Vectorize.
 
 ---
